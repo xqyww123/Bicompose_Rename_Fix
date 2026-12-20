@@ -2,7 +2,7 @@
 	path = worktrees/Isabelle2026-bicompose_rename_fix
 	url = https://github.com/xqyww123/isabelle-patched.git
 	branch = Isabelle2026/bicompose_rename_fix
-	base = Isabelle2026/pristine
+	base = Isabelle2026/dynamic_dispatcher
 	ignore = all
 [submodule "worktrees/Isabelle2026-bicompose_rename_fix-stock"]
 	path = worktrees/Isabelle2026-bicompose_rename_fix-stock
